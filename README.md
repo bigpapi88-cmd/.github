@@ -91,3 +91,6 @@ def get_latest_versions_and_update():
     print("\nArchivo config.json actualizado con éxito.")
 
 get_latest_versions_and_update()
+git add .github/workflows/sincronizar.yml
+git commit -m "Añadir workflow de sincronización"
+git push origin main
